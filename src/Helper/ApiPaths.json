@@ -1,0 +1,6 @@
+{
+    "BaseUrl": "https://token-saas-token-service-dev-api.ratnamstaging.in/api/",
+    "login": "users/login",
+    "dashboard": "/dashboard"
+
+}
